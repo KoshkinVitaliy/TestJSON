@@ -1,0 +1,42 @@
+[
+  {
+    "airline_id": 1,
+    "name": "Aeroflot",
+    "code": "SU",
+    "country": "Russia",
+    "website": "www.aeroflot.ru",
+    "contact_phone": "+74951234567"
+  },
+  {
+    "airline_id": 2,
+    "name": "Lufthansa",
+    "code": "LH",
+    "country": "Germany",
+    "website": "www.lufthansa.com",
+    "contact_phone": "+4969123456"
+  },
+  {
+    "airline_id": 3,
+    "name": "Emirates",
+    "code": "EK",
+    "country": "UAE",
+    "website": "www.emirates.com",
+    "contact_phone": null
+  },
+  {
+    "airline_id": 4,
+    "name": "American Airlines",
+    "code": "AA",
+    "country": "USA",
+    "website": "www.aa.com",
+    "contact_phone": "+18001234567"
+  },
+  {
+    "airline_id": 5,
+    "name": "Air France",
+    "code": "AF",
+    "country": "France",
+    "website": "",
+    "contact_phone": "+33123456789"
+  }
+]
